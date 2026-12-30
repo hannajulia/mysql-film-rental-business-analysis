@@ -1,0 +1,6 @@
+revenue_month,total_revenue,previous_month_revenue,revenue_change,mom_growth_percentage
+2005-05,4823.44,NULL,NULL,NULL
+2005-06,9629.89,4823.44,4806.45,99.65
+2005-07,28368.91,9629.89,18739.02,194.59
+2005-08,24070.14,28368.91,-4298.77,-15.15
+2006-02,514.18,NULL,NULL,NULL

@@ -1,0 +1,5 @@
+customer_segment,total_customers,total_revenue,average_spending,minimum_spending,maximum_spending
+"High Value",150,21876.45,145.84,128.71,221.55
+"Upper-Mid Value",150,17818.77,118.79,110.73,128.70
+"Lower-Mid Value",150,15425.27,102.84,94.78,110.73
+"Low Value",149,12286.07,82.46,50.85,94.77
